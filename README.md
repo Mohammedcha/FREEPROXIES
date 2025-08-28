@@ -17,3 +17,9 @@ FREEPROXIES is a Python script that downloads free proxy lists and tests them to
 git clone https://github.com/mohammedcha/FREEPROXIES.git
 cd FREEPROXIES
 pip install -r requirements.txt
+```
+
+##  Run the script with Python:
+```bash
+python proxy_tester.py
+```
